@@ -15,9 +15,11 @@ Puisque $n$ est la taille de la matrice, il est possible de dire que le graphe �
 Puisque la marche la plus longue possible dans un graphe (*orienté ou pas*), est forcément égal à tous les sommets dans le graphe, la longueur jusqu'à auquel il faut calculer la matrice d'adjacence est donc aussi égale à $n$. 
 
 Donc
+
 $$
 B= \sum_{k=1}^n A^n
 $$
+
 si un élément est égal à zero, ça veux dire qu'il pas accessible depuis un autre point dans le graphe. Selon la définition, ça veux donc dire que le graphe n'est pas connexe.
 $$
 \begin{align}
