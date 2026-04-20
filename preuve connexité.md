@@ -21,6 +21,7 @@ B= \sum_{k=1}^n A^n
 $$
 
 si un élément est égal à zero, ça veux dire qu'il pas accessible depuis un autre point dans le graphe. Selon la définition, ça veux donc dire que le graphe n'est pas connexe.
+
 $$
 \begin{align}
 \prod_{i \in B} i> 0 \implies A \text{ est connexe}
